@@ -1180,13 +1180,13 @@
       <div class="section-head center">
         <span class="eyebrow">Founding members · 2026</span>
         <h2>Join as a founding member. Free through 2026.</h2>
-        <p>Commercial launch is January 1, 2027. Until then, every agent who joins uses Pro at $0 and keeps the launch price for all of 2027.</p>
+        <p>Commercial launch is January 1, 2027. Until then, every agent who joins uses Pro at $0 and keeps the early member price for all of 2027.</p>
       </div>
       <p class="pricing-lede">Pro: <strong>it reaches out first.</strong> Premium: <strong>AI fills it in.</strong> Custom: <strong>consulting for agencies.</strong></p>
       <div class="pricing-grid">
         <div class="price-card featured">
           <h3>Pro</h3>
-          <span class="launch-ribbon">Launch special</span>
+          <span class="launch-ribbon">Early member price</span>
           <div class="price-was"><s aria-label="Regular price $99.99">$99.99</s><span class="price-save">Save 40%</span></div>
           <div class="amount sale">$59.99 <span>/ user / month</span></div>
           <p class="price-ends">No limit on sign-ups. Free through Dec 31, 2026, then $59.99 for all of 2027 · Join by Dec 31, 2026<span class="js-days-left"></span></p>
@@ -1238,7 +1238,7 @@
           <a href="mailto:info@titusdl.com" class="btn btn-primary js-start" data-plan="Custom">Request a consultation</a>
         </div>
       </div>
-      <p class="lock-note">Join by December 31, 2026: free until then, and your launch price for all of 2027.</p>
+      <p class="lock-note">Join by December 31, 2026: free until then, and your early member price for all of 2027.</p>
       <p class="price-fineprint">Every plan includes a HIPAA BAA. Prices in USD, before sales tax.</p>
       <p style="text-align:center; margin-top:18px"><a href="/faq.html" class="link-more">Questions? Read the FAQ <span aria-hidden="true">›</span></a></p>
       <!-- 2027 REGULAR PRICES: hidden until January 2027 (TK, 2026-11-06), so early-access
@@ -1312,7 +1312,7 @@
     return "mailto:info@titusdl.com?subject=" + encodeURIComponent(subject) +
            "&body=" + encodeURIComponent(body);
   };
-  // "· N days left" next to the launch-special end date; hidden once it has passed.
+  // "· N days left" next to the early-price end date; hidden once it has passed.
   if (Math.ceil((new Date(2027, 0, 1) - new Date()) / 864e5) > 0) document.querySelectorAll(".js-days-only").forEach(function (el) {
     var n = Math.ceil((new Date(2027, 0, 1) - new Date()) / 864e5); el.textContent = n + (n === 1 ? " day left" : " days left"); el.hidden = false;
   });
